@@ -39,7 +39,7 @@ services:
       - PUID=1000  # User ID for the runner and the jobs it runs
       - PGID=1000  # Group ID for the runner and the jobs it runs
       - TZ=UTC  # Timezone for the container
-      - FORGEJO_URL=https://forgejo.example.com/  # URL of the Forgejo instance, as the runner reaches it
+      - FORGEJO_URL=  # URL of the Forgejo instance, as the runner reaches it (e.g. https://git.example.com)
       - FORGEJO_RUNNER_UUID=  # UUID Forgejo shows when you create the runner
       - FORGEJO_RUNNER_TOKEN=<FORGEJO_RUNNER_TOKEN>  # Token Forgejo shows when you create the runner
     volumes:
@@ -60,7 +60,7 @@ DIRECTOR_PROJECT=forgejo-runner
 PUID=1000
 PGID=1000
 TZ=UTC
-FORGEJO_URL=https://forgejo.example.com/
+FORGEJO_URL=
 FORGEJO_RUNNER_UUID=
 FORGEJO_RUNNER_TOKEN=<FORGEJO_RUNNER_TOKEN>
 ```
@@ -126,7 +126,7 @@ services:
       - PUID=1000
       - PGID=1000
       - TZ=UTC
-      - FORGEJO_URL=https://forgejo.example.com/
+      - FORGEJO_URL=
       - FORGEJO_RUNNER_UUID=
       - FORGEJO_RUNNER_TOKEN=<FORGEJO_RUNNER_TOKEN>
     volumes:
@@ -144,7 +144,7 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | `PUID` | `1000` | User ID for the runner and the jobs it runs |
 | `PGID` | `1000` | Group ID for the runner and the jobs it runs |
 | `TZ` | `UTC` | Timezone for the container |
-| `FORGEJO_URL` | `https://forgejo.example.com/` | URL of the Forgejo instance, as the runner reaches it |
+| `FORGEJO_URL` | `` | URL of the Forgejo instance, as the runner reaches it (e.g. https://git.example.com) |
 | `FORGEJO_RUNNER_UUID` | `` | UUID Forgejo shows when you create the runner |
 | `FORGEJO_RUNNER_TOKEN` | `<FORGEJO_RUNNER_TOKEN>` | Token Forgejo shows when you create the runner |
 
