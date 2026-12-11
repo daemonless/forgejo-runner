@@ -17,13 +17,42 @@ Runs Forgejo Actions jobs natively on FreeBSD, inside the container, for a Forge
 | **Source** | [https://code.forgejo.org/forgejo/runner](https://code.forgejo.org/forgejo/runner) |
 | **Website** | [https://forgejo.org/docs/latest/admin/actions/](https://forgejo.org/docs/latest/admin/actions/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+## Registering the runner
+In Forgejo, open **Site administration > Actions > Runners** (or the
+runners page of an organisation, user or repository), create a runner and
+copy the UUID and token it shows into `FORGEJO_RUNNER_UUID` and
+`FORGEJO_RUNNER_TOKEN`. On first start the image writes them to
+`/config/config.yaml`. After that the file is yours: the variables are
+not read again while it exists (the container logs a line saying so).
+Edit the file to change labels, run more than one job at a time
+(`runner.capacity`) or let running jobs finish on shutdown
+(`runner.shutdown_timeout`; by default `podman stop` cancels them). Run
+`forgejo-runner generate-config` in the container to see every option.
+Labels must end in `:host`.
+
+A `/config/.runner` file left by the old `register` command conflicts
+with the generated config: remove it.
+
+Without those variables and without a `/config/config.yaml`, the
+container stays up, logs what it needs and starts the runner as soon as
+the file appears.
+
+## What jobs can do
+Jobs run **inside this container** as the `bsd` user (the runner's `host`
+executor). There is no per-job isolation. A job runs as the same user
+that owns `/config`, so any workflow can read the runner token in
+`/config/config.yaml`, change that file, and leave files behind that
+later jobs and restarts will see. Only connect this runner to
+repositories whose workflows, and whose contributors' pull requests, you
+trust. Select it in a workflow with `runs-on: freebsd`.
+
+The image ships `git`, `node` (for JavaScript actions such as
+`actions/checkout`) and `bash`. Anything else a job needs has to be added
+in an image built from this one. Workflows written for Linux containers
+(`container:`, `services:`, Docker actions) do not run on this executor.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -110,6 +139,14 @@ Save the files above, then run `appjail-director up`.
 
 
 
+### Fjord
+
+Install and manage **Forgejo Runner** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install forgejo-runner
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -154,40 +191,11 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 |------|-------------|
 | `/config` | config.yaml (holds the runner token), action cache and job workspaces |
 
-## Registering the runner
-In Forgejo, open **Site administration > Actions > Runners** (or the
-runners page of an organisation, user or repository), create a runner and
-copy the UUID and token it shows into `FORGEJO_RUNNER_UUID` and
-`FORGEJO_RUNNER_TOKEN`. On first start the image writes them to
-`/config/config.yaml`. After that the file is yours: the variables are
-not read again while it exists (the container logs a line saying so).
-Edit the file to change labels, run more than one job at a time
-(`runner.capacity`) or let running jobs finish on shutdown
-(`runner.shutdown_timeout`; by default `podman stop` cancels them). Run
-`forgejo-runner generate-config` in the container to see every option.
-Labels must end in `:host`.
-
-A `/config/.runner` file left by the old `register` command conflicts
-with the generated config: remove it.
-
-Without those variables and without a `/config/config.yaml`, the
-container stays up, logs what it needs and starts the runner as soon as
-the file appears.
-
-## What jobs can do
-Jobs run **inside this container** as the `bsd` user (the runner's `host`
-executor). There is no per-job isolation. A job runs as the same user
-that owns `/config`, so any workflow can read the runner token in
-`/config/config.yaml`, change that file, and leave files behind that
-later jobs and restarts will see. Only connect this runner to
-repositories whose workflows, and whose contributors' pull requests, you
-trust. Select it in a workflow with `runs-on: freebsd`.
-
-The image ships `git`, `node` (for JavaScript actions such as
-`actions/checkout`) and `bash`. Anything else a job needs has to be added
-in an image built from this one. Workflows written for Linux containers
-(`container:`, `services:`, Docker actions) do not run on this executor.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
