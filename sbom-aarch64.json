@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T01:32:00Z",
+  "generated": "2026-12-16T12:00:01Z",
   "image": "forgejo-runner",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "13.2.0_1",
+      "app_version": "13.2.0_2",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:29:55Z",
+      "generated": "2026-12-16T11:57:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -309,7 +309,7 @@
               "APACHE20"
             ],
             "name": "forgejo-act_runner",
-            "version": "13.2.0_1"
+            "version": "13.2.0_2"
           },
           {
             "licenses": [
@@ -877,7 +877,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "tags.cncf.io/container-device-interface",
@@ -915,7 +915,7 @@
     "pkg-latest-aarch64": {
       "app_version": "13.2.0_1",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:30:01Z",
+      "generated": "2026-12-16T11:57:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
