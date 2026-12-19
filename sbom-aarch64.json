@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T12:00:01Z",
+  "generated": "2026-12-19T10:30:37Z",
   "image": "forgejo-runner",
   "tags": {
     "pkg-aarch64": {
       "app_version": "13.2.0_2",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:57:27Z",
+      "generated": "2026-12-19T10:28:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -913,9 +913,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "13.2.0_1",
+      "app_version": "13.2.0_2",
       "arch": "aarch64",
-      "generated": "2026-12-16T11:57:31Z",
+      "generated": "2026-12-19T10:28:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1190,14 +1190,14 @@
               "MIT"
             ],
             "name": "corepack",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -1219,7 +1219,7 @@
               "APACHE20"
             ],
             "name": "forgejo-act_runner",
-            "version": "13.2.0_1"
+            "version": "13.2.0_2"
           },
           {
             "licenses": [
@@ -1345,7 +1345,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -1359,7 +1359,7 @@
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.4_1"
+            "version": "9.5.0"
           },
           {
             "licenses": [
@@ -1373,7 +1373,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -1409,14 +1409,14 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.1.1"
+            "version": "5.4.1"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -1431,7 +1431,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -1788,7 +1788,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "tags.cncf.io/container-device-interface",
@@ -1801,7 +1801,7 @@
           {
             "name": "corepack",
             "purl": "",
-            "version": "0.36.0"
+            "version": "0.37.0"
           }
         ],
         "php": [],
