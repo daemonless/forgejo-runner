@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T22:49:28Z",
+  "generated": "2026-12-19T09:45:47Z",
   "image": "forgejo-runner",
   "tags": {
     "pkg-amd64": {
       "app_version": "13.2.0_2",
       "arch": "amd64",
-      "generated": "2026-12-11T17:22:37Z",
+      "generated": "2026-12-19T09:43:11Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -287,7 +287,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -462,7 +462,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -915,7 +915,7 @@
     "pkg-latest-amd64": {
       "app_version": "13.2.0_2",
       "arch": "amd64",
-      "generated": "2026-12-13T22:48:41Z",
+      "generated": "2026-12-19T09:37:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1183,21 +1183,21 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "corepack",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -1373,7 +1373,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.23.0_1"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -1416,7 +1416,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -1801,7 +1801,7 @@
           {
             "name": "corepack",
             "purl": "",
-            "version": "0.36.0"
+            "version": "0.37.0"
           }
         ],
         "php": [],
