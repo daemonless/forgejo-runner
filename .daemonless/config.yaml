@@ -9,7 +9,7 @@ build:
       default: true
     - tag: pkg-latest
       args:
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
 
 cit:
   mode: shell
