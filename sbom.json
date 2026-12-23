@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T15:29:47Z",
+  "generated": "2026-12-23T13:49:05Z",
   "image": "forgejo-runner",
   "tags": {
     "pkg-amd64": {
@@ -918,9 +918,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "13.2.0_2",
+      "app_version": "13.3.0",
       "arch": "amd64",
-      "generated": "2026-12-19T09:37:30Z",
+      "generated": "2026-12-23T13:48:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1224,7 +1224,7 @@
               "APACHE20"
             ],
             "name": "forgejo-act_runner",
-            "version": "13.2.0_2"
+            "version": "13.3.0"
           },
           {
             "licenses": [
@@ -1239,7 +1239,7 @@
               "GPLv2"
             ],
             "name": "git-lite",
-            "version": "2.56.1_1"
+            "version": "2.98.0"
           },
           {
             "licenses": [
@@ -1378,7 +1378,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.24.0"
+            "version": "24.24.0_1"
           },
           {
             "licenses": [
@@ -1392,7 +1392,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -1414,7 +1414,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
@@ -1513,7 +1513,7 @@
           {
             "name": "github.com/docker/cli",
             "purl": "",
-            "version": "v29.8.1+incompatible"
+            "version": "v29.8.2+incompatible"
           },
           {
             "name": "github.com/docker/docker-credential-helpers",
@@ -1538,12 +1538,12 @@
           {
             "name": "github.com/felixge/httpsnoop",
             "purl": "",
-            "version": "v1.0.4"
+            "version": "v1.1.0"
           },
           {
             "name": "github.com/go-logr/logr",
             "purl": "",
-            "version": "v1.4.3"
+            "version": "v1.4.4"
           },
           {
             "name": "github.com/go-logr/stdr",
@@ -1628,12 +1628,12 @@
           {
             "name": "github.com/moby/moby/api",
             "purl": "",
-            "version": "v1.56.0"
+            "version": "v1.56.1"
           },
           {
             "name": "github.com/moby/moby/client",
             "purl": "",
-            "version": "v0.6.0"
+            "version": "v0.6.1"
           },
           {
             "name": "github.com/moby/patternmatcher",
@@ -1718,22 +1718,27 @@
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
             "purl": "",
-            "version": "v0.61.0"
+            "version": "v0.69.0"
           },
           {
             "name": "go.opentelemetry.io/otel",
             "purl": "",
-            "version": "v1.44.0"
+            "version": "v1.47.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/log",
+            "purl": "",
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/metric",
             "purl": "",
-            "version": "v1.44.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/trace",
             "purl": "",
-            "version": "v1.44.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.yaml.in/yaml/v3",
@@ -1748,42 +1753,42 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.58.0"
+            "version": "v0.62.0"
           },
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.22.0"
+            "version": "v0.24.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.48.0"
+            "version": "v0.49.0"
           },
           {
             "name": "golang.org/x/term",
             "purl": "",
-            "version": "v0.45.0"
+            "version": "v0.47.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.41.0"
+            "version": "v0.43.0"
           },
           {
             "name": "golang.org/x/time",
             "purl": "",
-            "version": "v0.15.0"
+            "version": "v0.16.0"
           },
           {
             "name": "google.golang.org/genproto/googleapis/rpc",
             "purl": "",
-            "version": "v0.0.0-20260526163538-3dc84a4a5aaa"
+            "version": "v0.0.0-20260706201446-f0a921348800"
           },
           {
             "name": "google.golang.org/grpc",
             "purl": "",
-            "version": "v1.83.2"
+            "version": "v1.84.0"
           },
           {
             "name": "google.golang.org/protobuf",
@@ -1818,14 +1823,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 72,
-        "go": 72,
+        "go": 73,
         "java": 0,
         "node": 1,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 145
+        "total": 146
       }
     }
   }
