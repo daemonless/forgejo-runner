@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22T15:34:22Z",
+  "generated": "2026-12-23T14:39:06Z",
   "image": "forgejo-runner",
   "tags": {
     "pkg-aarch64": {
       "app_version": "13.2.0_2",
       "arch": "aarch64",
-      "generated": "2026-12-22T15:32:02Z",
+      "generated": "2026-12-23T14:37:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -915,7 +915,7 @@
     "pkg-latest-aarch64": {
       "app_version": "13.2.0_2",
       "arch": "aarch64",
-      "generated": "2026-12-22T15:32:07Z",
+      "generated": "2026-12-23T14:37:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
